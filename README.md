@@ -4,6 +4,12 @@
 
 **[下载 Windows x64 免安装版](https://github.com/ShawnCNE/RigLab/releases/download/v5.1.0/RigLab-5.1.0-win-x64.exe)**　·　[查看版本说明](https://github.com/ShawnCNE/RigLab/releases/tag/v5.1.0)
 
+<p align="center">
+  <img src="./previews/tk2.webp" width="32%" alt="乔思伯 TK-2 海景房">
+  <img src="./previews/ch270.webp" width="32%" alt="九州风神 CH270 立式装机">
+  <img src="./previews/aorus.webp" width="32%" alt="技嘉 AORUS MASTER 显卡">
+</p>
+
 ## 快速上手
 
 1. 点击顶部机箱名称，从 12 款机箱中选择一款。左侧选中零部件，右侧查看规格或更换型号。
